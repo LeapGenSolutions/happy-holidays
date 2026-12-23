@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="A special video wish made just for you.">
+
+    <title>A Special Wish For You</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="experience">
+
+        <!-- Video Player -->
+        <video
+            id="wishVideo"
+            class="wish-video"
+            autoplay
+            muted
+            playsinline
+            preload="auto"
+        >
+            <source src="assets/wishes.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <!-- Sound Activation -->
+        <button id="soundButton" class="sound-overlay">
+            <span>♪</span>
+            <p>Tap to hear the music</p>
+        </button>
+
+        <!-- Ending Screen -->
+        <section id="endingScreen" class="ending-screen">
+
+            <div class="ending-content">
+
+                <p class="ending-caption">
+                    Team LeapGen AI wishes
+                </p>
+
+                <h1>
+                    Happy
+                    <br>
+                   Holidays!
+                </h1>
+
+                <p class="ending-description">
+                    Sending you lots of love and warm wishes.
+                </p>
+
+                <button id="replayButton" class="replay-button">
+                    ↻ Watch Again
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
